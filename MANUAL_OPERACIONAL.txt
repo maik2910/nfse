@@ -1,0 +1,14 @@
+MANUAL OPERACIONAL - NFS-e SALVADOR
+
+1. Coloque o arquivo rps.txt na pasta /entrada
+2. Execute processar_lote.php
+3. O sistema irá:
+   - Gerar XML
+   - Assinar
+   - Enviar em lote
+4. Consulte protocolos em /retorno/protocolos
+5. NFS-e retornadas ficam em /retorno/nfse
+6. Erros ficam em /retorno/erros
+
+Agendamento:
+Use o Agendador de Tarefas do Windows com php.exe

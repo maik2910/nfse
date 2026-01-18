@@ -1,0 +1,9 @@
+ERROS REAIS - PREFEITURA DE SALVADOR
+
+E001 - Assinatura inválida
+E002 - CNPJ não autorizado
+E003 - Item da lei inválido
+E004 - ISS incompatível
+E005 - Tomador inconsistente
+E006 - RPS duplicado
+E007 - Certificado vencido

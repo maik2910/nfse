@@ -1,0 +1,11 @@
+CHECKLIST PRODUÇÃO - NFS-e SALVADOR
+
+[ ] Certificado A1 válido
+[ ] CNPJ XML = Certificado
+[ ] Inscrição Municipal correta
+[ ] Item da Lei válido
+[ ] Simples Nacional = 1
+[ ] ISS Retido = 1
+[ ] Tomador fora de Salvador
+[ ] Sequência RPS correta
+[ ] Envio em lote

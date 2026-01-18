@@ -1,0 +1,29 @@
+C:\nfse_salvador
+│
+├── config
+│   ├── config.php
+│   └── certificado.pfx
+│
+├── entrada
+│   ├── rps.txt
+│   └── processados
+│
+├── xml
+│   ├── gerar_xml.php
+│   └── assinar_xml.php
+│
+├── webservice
+│   ├── enviar_lote.php
+│   ├── consultar_lote.php
+│   └── consultar_nfse.php
+│
+├── retorno
+│   ├── protocolos
+│   ├── nfse
+│   ├── erros
+│   └── logs
+│
+├── processar_lote.php
+├── consultar_pendentes.php
+├── reprocessar_erros.php
+└── README.txt

@@ -1,0 +1,28 @@
+[2025-12-15 00:07:56] ERRO: XML inválido segundo o XSD:
+Linha 11, Coluna 0: Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': The QName value '{http://www.w3.org/2000/09/xmldsig#}SignedInfo' does not resolve to a(n) element declaration.
+[2025-12-15 00:14:30] ERRO: XML inválido segundo o XSD:
+Linha 462, Coluna 0: Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+Linha 511, Coluna 0: Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+Linha 560, Coluna 0: Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+Linha 638, Coluna 0: Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+[2025-12-15 00:21:20] ERRO: XML inválido segundo o XSD:
+Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+Element '{http://www.w3.org/2001/XMLSchema}element', attribute 'ref': References from this schema to components in the namespace 'http://www.w3.org/2000/09/xmldsig#' are not allowed, since not indicated by an import statement.
+
+[2025-12-15 00:22:46] ERRO: Certificado A1 não encontrado.
+[2025-12-15 00:23:38] ERRO: Erro HTTP 404 no envio SOAP.
+[2025-12-15 00:27:03] ERRO: Senha do certificado inválida.
+[2025-12-15 00:27:17] ERRO: Erro HTTP 404 no envio SOAP.
+[2025-12-16 11:43:08] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-16 11:44:14] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-16 11:45:05] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-16 11:49:53] ERRO: Erro cURL: Could not resolve host: nfsehml.sefaz.salvador.ba.gov.br
+[2025-12-16 11:50:29] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-17 11:11:39] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-19 11:08:47] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-19 11:09:13] ERRO: Erro HTTP 403 no envio SOAP.
+[2025-12-19 11:15:25] ERRO: Senha do certificado inválida.
+[2026-01-07 14:28:32] ERRO: Erro HTTP 403 no envio SOAP.
+[2026-01-07 14:29:14] ERRO: Senha do certificado inválida.
+[2026-01-07 14:30:13] ERRO: Erro HTTP 403 no envio SOAP.
